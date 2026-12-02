@@ -6,9 +6,8 @@ require("markview").setup({
         icon_provider = "devicons",
     },
     markdown = {
-        headings = presets.headings.arrowed,
+        headings = presets.headings.numbered,
         tables = presets.tables.single,
-        block_quotes = presets.block_quotes.obsidian,
     },
 })
 
