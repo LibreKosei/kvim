@@ -1,4 +1,7 @@
-{ vimPlugins }:
+{ vimPlugins, pkgs }:
+let
+  blueprint = pkgs.neovimUtils.grammarToPlugin pkgs.tree-sitter-grammars.tree-sitter-blueprint;
+in
 with vimPlugins; [
     { plugin = lz-n;                            optional = false; }
     { plugin = lualine-nvim;                    optional = false; }
@@ -12,6 +15,7 @@ with vimPlugins; [
     { plugin = nvim-colorizer-lua;              optional = true;  }
 
     { plugin = nvim-treesitter.withAllGrammars; optional = false; }
+    { plugin = blueprint;                       optional = false; }
 
     { plugin = nvim-lspconfig;                  optional = false; }
 ]
