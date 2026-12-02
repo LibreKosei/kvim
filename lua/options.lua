@@ -53,7 +53,12 @@ g.mapleader = ' '
 
 --- folding
 vim.o.foldcolumn = "0"
-vim.o.foldlevel = 99  
+vim.o.foldlevel = 99
 vim.o.foldlevelstart = 99
 vim.o.foldenable = true
 vim.opt.viewoptions = { "folds", "cursor" }
+
+opt.wrap = true
+opt.linebreak = true
+opt.breakindent = true
+opt.breakindentopt = "list:-1"
