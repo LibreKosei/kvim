@@ -19,6 +19,10 @@ let
       ripgrep
       nixfmt
       fzf
+
+      # required by typst-preview. More on https://github.com/chomosuke/typst-preview.nvim
+      websocat
+      tinymist
   ] ++ lib.optionals (extraPackages != []) extraPackages;
   
   initLua = ''

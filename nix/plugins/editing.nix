@@ -7,4 +7,5 @@ with vimPlugins; [
     { plugin = markview-nvim;       optional = false; }
     { plugin = nvim-ufo;            optional = true; }
     { plugin = promise-async;       optional = true; }
+    { plugin = typst-preview-nvim;  optional = false; }
 ]
