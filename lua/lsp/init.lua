@@ -14,7 +14,8 @@ local servers = {
     "jsonls",
     "hls",
     "ts_ls",
-    "blueprint_ls"
+    "blueprint_ls",
+    "tinymist",
 }
 
 vim.lsp.enable(servers)
