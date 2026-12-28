@@ -10,7 +10,7 @@ local servers = {
     "markdown_oxide",
     "svelte",
     "cssls",
-    "html",
+    "superhtml",
     "jsonls",
     "hls",
     "ts_ls",
