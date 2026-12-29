@@ -2,6 +2,9 @@ vim.lsp.config("*", {
     root_markers = { ".git" },
 })
 
+local capabilities = vim.lsp.protocol.make_client_capabilities()
+capabilities.textDocument.completion.completionItem.snippetSupport = true
+
 local servers = {
     "lua_ls",
     "nixd",
@@ -17,6 +20,10 @@ local servers = {
     "blueprint_ls",
     "tinymist",
 }
+
+vim.lsp.config('cssls', {
+    capabilities = capabilities,
+})
 
 vim.lsp.enable(servers)
 
