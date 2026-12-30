@@ -6,8 +6,8 @@ return {
             keymap = {
                 preset = 'default',
                 ['<CR>'] = { 'accept', 'fallback' },
-                ['<Tab>'] = { 'select_next', 'fallback' },
-                ['<S-Tab>'] = { 'select_prev', 'fallback' },
+                ['<Tab>'] = { 'select_next', 'snippet_forward', 'fallback' },
+                ['<S-Tab>'] = { 'select_prev', 'snippet_backward', 'fallback' },
             },
             completion = {
                 menu = {
